@@ -1,0 +1,103 @@
+======================================================================
+  Implementation 1: Region-Based Screen Transmission Benchmark
+  Frames per workload : 120
+  Screen resolution   : 1920 x 1080
+  Tile size           : 128 px
+  JPEG quality        : 75
+  SSIM evaluation     : enabled
+======================================================================
+  CPU user time for both runs: 9.27 s
+
+======================================================================
+  Workload: 1. Static desktop
+======================================================================
+Metric                              A: Full-frame    B: Region-based      Change
+----------------------------------------------------------------------
+  Total bytes sent                       687.9 KB           690.2 KB       +0.3%
+  Avg kbit per frame                   46.96 kbit         47.11 kbit       +0.3%
+  Total captured frames                       120                120       +0.0%
+  Frames transmitted                            1                  1       +0.0%
+  Unchanged (skipped)                         119                119       +0.0%
+  Avg encode time                        55.95 ms           27.45 ms      -50.9%
+  Regions/messages sent                         1                  1       +0.0%
+
+  SSIM (region vs. original): 0.5629  (1.0 = perfect)
+
+  Region mode uses 2.3 KB MORE than full-frame in this workload
+
+  CPU user time for both runs: 7.81 s
+
+======================================================================
+  Workload: 2. Small text editor changes
+======================================================================
+Metric                              A: Full-frame    B: Region-based      Change
+----------------------------------------------------------------------
+  Total bytes sent                       36.34 MB           716.7 KB      -98.1%
+  Avg kbit per frame                 2540.30 kbit         48.93 kbit      -98.1%
+  Total captured frames                       120                120       +0.0%
+  Frames transmitted                          120                120       +0.0%
+  Unchanged (skipped)                           0                  0         N/A
+  Avg encode time                        44.99 ms           24.27 ms      -46.0%
+  Regions/messages sent                       120                120       +0.0%
+
+  SSIM (region vs. original): 0.5239  (1.0 = perfect)
+
+  ** Region mode saves 35.64 MB (98.1%) in this workload **
+
+  CPU user time for both runs: 14.39 s
+
+======================================================================
+  Workload: 3. Scrolling content
+======================================================================
+Metric                              A: Full-frame    B: Region-based      Change
+----------------------------------------------------------------------
+  Total bytes sent                       42.42 MB           42.71 MB       +0.7%
+  Avg kbit per frame                 2965.66 kbit       2985.58 kbit       +0.7%
+  Total captured frames                       120                120       +0.0%
+  Frames transmitted                          120                120       +0.0%
+  Unchanged (skipped)                           0                  0         N/A
+  Avg encode time                        23.74 ms          104.54 ms     +340.3%
+  Regions/messages sent                       120                120       +0.0%
+
+  SSIM (region vs. original): 0.8697  (1.0 = perfect)
+
+  Region mode uses 291.7 KB MORE than full-frame in this workload
+
+  CPU user time for both runs: 10.02 s
+
+======================================================================
+  Workload: 4. Window switch
+======================================================================
+Metric                              A: Full-frame    B: Region-based      Change
+----------------------------------------------------------------------
+  Total bytes sent                        3.23 MB            3.24 MB       +0.3%
+  Avg kbit per frame                  226.01 kbit        226.63 kbit       +0.3%
+  Total captured frames                       120                120       +0.0%
+  Frames transmitted                            4                  4       +0.0%
+  Unchanged (skipped)                         116                116       +0.0%
+  Avg encode time                        63.73 ms           24.88 ms      -61.0%
+  Regions/messages sent                         4                  4       +0.0%
+
+  SSIM (region vs. original): 0.5863  (1.0 = perfect)
+
+  Region mode uses 9.1 KB MORE than full-frame in this workload
+
+  CPU user time for both runs: 24.45 s
+
+======================================================================
+  Workload: 5. High-activity (video-like)
+======================================================================
+Metric                              A: Full-frame    B: Region-based      Change
+----------------------------------------------------------------------
+  Total bytes sent                      143.35 MB          143.63 MB       +0.2%
+  Avg kbit per frame                10020.75 kbit      10040.66 kbit       +0.2%
+  Total captured frames                       120                120       +0.0%
+  Frames transmitted                          120                120       +0.0%
+  Unchanged (skipped)                           0                  0         N/A
+  Avg encode time                        72.54 ms          146.27 ms     +101.6%
+  Regions/messages sent                       120                120       +0.0%
+
+  SSIM (region vs. original): 0.6098  (1.0 = perfect)
+
+  Region mode uses 291.7 KB MORE than full-frame in this workload
+

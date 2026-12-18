@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+received_from_client/
+received_from_host/
+benchmarks/local-results.txt
+.env
